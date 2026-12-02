@@ -58,6 +58,14 @@
       "**/*.(t|j)s"
     ],
     "coverageDirectory": "../coverage",
+    "coverageThreshold": {
+      "global": {
+        "statements": 55,
+        "branches": 70,
+        "functions": 75,
+        "lines": 60
+      }
+    },
     "testEnvironment": "node"
   }
 }
